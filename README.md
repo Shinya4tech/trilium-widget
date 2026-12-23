@@ -6,6 +6,8 @@
 
 <p align="center">Your Trilium journal, right on your Mac desktop.</p>
 
+<img src=".github/assets/demo.png" alt="Demo Screenshot" width="600" />
+
 <p align="center"><a href="README.ja.md">日本語</a></p>
 
 If you keep a daily to-do list in [Trilium Notes](https://github.com/TriliumNext/Trilium), you probably open your journal several times a day just to check what's left to do. I wanted to make that a little easier.

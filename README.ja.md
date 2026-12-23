@@ -6,6 +6,8 @@
 
 <p align="center">Triliumのジャーナルを、Macのデスクトップに。</p>
 
+<img src=".github/assets/demo.png" alt="Demo Screenshot" width="600" />
+
 <p align="center"><a href="README.md">English</a></p>
 
 [Trilium Notes](https://github.com/TriliumNext/Trilium) で毎日のタスクを管理していると、残りのタスクを確認するためだけにジャーナルを開くことがよくあります。もう少し手軽に使えたらと思い、このウィジェットを作りました。
