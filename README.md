@@ -6,7 +6,7 @@
 
 <p align="center">Your Trilium journal, right on your Mac desktop.</p>
 
-<img src=".github/assets/demo.png" alt="Demo Screenshot" width="600" />
+<p align="center"><img src=".github/assets/demo.png" alt="Demo Screenshot" width="600" /></p>
 
 <p align="center"><a href="README.ja.md">日本語</a></p>
 

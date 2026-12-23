@@ -6,7 +6,7 @@
 
 <p align="center">Triliumのジャーナルを、Macのデスクトップに。</p>
 
-<img src=".github/assets/demo.png" alt="Demo Screenshot" width="600" />
+<p align="center"><img src=".github/assets/demo.png" alt="Demo Screenshot" width="600" /></p>
 
 <p align="center"><a href="README.md">English</a></p>
 
